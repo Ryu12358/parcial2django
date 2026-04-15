@@ -1,0 +1,129 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: black;
+    color: #f2f2f2;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    height: 40px;
+}
+
+.brand {
+    font-weight: bold;
+    font-size: 1.4em;
+}
+
+.nav-links a {
+    font-weight: bold;
+    margin-left: 20px;
+    color: #f2f2f2;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+main {
+    color: #f2f2f2;
+    flex: 1;
+    padding: 20px;
+    background-image: url("./background-prog.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.content {
+    display: flex;
+    align-items: flex-start; /* Alinea arriba */
+    gap: 20px; /* Espacio entre texto e imagen */
+}
+
+.texto {
+    flex: 1; /* Ocupa todo el espacio disponible */
+    background-color: rgba(0,0,0,0.3); /* Color de fondo */
+    padding: 20px; /* Espacio interno */
+    border-radius: 10px; /* Bordes redondeados */
+    text-shadow: 0 5px 10px rgba(0,0,0,0.9);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5); /* Sombra suave */
+}
+
+.media {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.media img {
+    max-width: 100%; /* Ajusta el tamaño de la imagen */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5); /* Sombra suave */
+}
+
+h1 {
+    text-shadow: 0 5px 10px rgba(0,0,0,0.9);
+}
+
+.extra {
+    font-size: 0.9em;
+    color: gray;
+    text-decoration: none;
+    text-shadow: 0 5px 10px rgba(0,0,0,0.9);
+}
+
+.extra a {
+    color: #f2f2f2;
+    text-decoration: none;
+}
+
+.extra a:hover {
+    text-decoration: underline;
+}
+
+.lista {
+    background-color: rgba(0,0,0,0.3);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    list-style: none;
+}
+
+.lista a {
+    color: #f2f2f2;
+    margin-left: 20px;
+    font-size: 1.4em;
+    text-shadow: 0 5px 10px rgba(0,0,0,0.9);
+    text-decoration: none;
+}
+
+.lista a:hover {
+    text-decoration: underline;
+}
+
+.entry {
+    background-color: rgba(0,0,0,0.3);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    text-shadow: 0 5px 10px rgba(0,0,0,0.9);
+}

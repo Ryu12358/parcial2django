@@ -1,0 +1,15 @@
+{% extends "modulo/base.html" %}
+{% load static %}
+
+{% block extra_head %}
+<title>Delete</title>
+{% endblock extra_head %}
+
+{% block content %}
+    <h1>Esta seguro de que quiere borrar esta canción?</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+        <input type="submit" value="Confirmar">
+    </form>
+{% endblock content %}

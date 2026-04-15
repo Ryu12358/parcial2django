@@ -1,0 +1,39 @@
+{% extends "modulo/base.html" %}
+{% load static %}
+
+{% block extra_head %}
+<title>{{ song.title }}</title>
+{% endblock extra_head %}
+
+{% block content %}
+    <h1>{{ song.title }} (por {{ song.artist }})</h1>
+    
+    <div class="content">
+        <div class="texto">
+            <h2>Descripción</h2>
+            <p>{{ song.description }}</p>
+
+            <h3>Letras</h3>
+            <p>{{ song.lyrics|linebreaks }}</p>
+        </div>
+        
+        <div class="media">
+            <img src="{{ song.cover.url }}" alt="{{ song.title }}">
+            <iframe data-testid="embed-iframe"
+                style="border-radius:12px"
+                width="100%"
+                height="152"
+                src="https://open.spotify.com/embed/track/{{link}}?utm_source=generator"
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+
+    <div class="extra">
+        <p>Entrada creada el {{ song.created_at }}</p>
+        <p>Ultima vez actualizada el {{ song.updated_at }}</p>
+
+        <a href="{% url 'update_song' song.id %}">Editar</a>
+        <a href="{% url 'delete_song' song.id %}">Borrar</a>
+    </div>
+{% endblock content %}

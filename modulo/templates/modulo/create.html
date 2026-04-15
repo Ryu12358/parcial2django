@@ -1,0 +1,21 @@
+{% extends "modulo/base.html" %}
+{% load static %}
+
+{% block extra_head %}
+    <title>Crear entrada</title>
+{% endblock extra_head %}
+
+{% block content %}
+    {% if creando %}
+    <h1>Añadir Canción</h1>
+    {% else %}
+    <h1>Editar Canción</h1>
+    {% endif %}
+
+    <form class="entry" method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form.as_p }}
+        
+        <input type="submit" {% if creando  %}value="Crear"{% else %}value="Editar"{% endif %}>
+    </form>
+{% endblock content %}
